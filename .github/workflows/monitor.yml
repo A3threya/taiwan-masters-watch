@@ -1,0 +1,27 @@
+name: Admissions source monitor
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: admissions-monitor
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python monitor.py
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          ALERT_TO: ${{ secrets.ALERT_TO }}
+      - run: |
+          git config user.name admissions-bot
+          git config user.email admissions-bot@users.noreply.github.com
+          git add data.json data.js
+          git diff --cached --quiet || (git commit -m 'Refresh admission sources' && git push)
