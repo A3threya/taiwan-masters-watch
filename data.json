@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-09T15:32:06.939262+00:00",
+  "checked": "2026-12-10T07:14:56.644372+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -35,7 +35,7 @@
     {
       "name": "NYCU",
       "url": "https://oia.nycu.edu.tw/",
-      "hash": "95e51c6ad1cb4305a8bc2d56c81669b976bd3749e494715422283423324600ec",
+      "hash": "716ea693a333762940fed3212b738763af8e1099e679c9cf4897bec659f45a8d",
       "matches": [
         "各領域計畫申請資訊",
         "UAAT國際年輕學者短期訪問獎助計畫 (115年計畫已於5月20日申請截止)",
@@ -50,11 +50,12 @@
         "【短期課程】2026/2027年姐妹校短期課程",
         "【實習】臺達電子歐洲荷蘭總部2027海外專業實習計畫公告",
         "【轉知】日本「岡崎嘉平太國際獎學財團」2028 年度獎學金招生說明會（12/11 下午 2:00 舉行），歡迎同學踴躍報名！",
+        "【短期課程】UBC 2026 暑期課程獎學金申請_4/1申請截止",
         "116學年度(2027秋季班)起台南校區智慧科學暨綠能學院系所整併事",
         "【獎學金】115學年度陽明交大陸在校生獎學金自2026年1月15日開放申請(3月15日中午12點截止)",
         "【活動】APRU 2027年第6屆亞太女性領導力導師計畫徵選公告 APWiL Mentoring Program 6th Cohort"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "NTHU",
@@ -234,7 +235,7 @@
     {
       "name": "YZU",
       "url": "https://www.yzu.edu.tw/",
-      "hash": "e325152d8027a47fa2e37ad3c7cdbc3e669541fa9845d2527e9ed203a3180c05",
+      "hash": "a2ff10a99a741aaca92a43e7369f5c9ccb6ba5b2d4ee30720e58e5083dc958f7",
       "matches": [
         "招生專區",
         "招生資訊",
@@ -251,8 +252,6 @@
         "學生宿舍網路使用申請",
         "元智QS亞洲排名居臺灣非醫科私校第一 招生與育才成果亮眼",
         "英國高等教育調查機構QS於11月3日公布2027亞洲大學排名，元智大學名列亞洲第247名，居臺灣非醫科私立大學第一名。元智近年招生與人才培育成果亮眼，大學分發入學持續100%滿招，學生人數穩健成長，入...",
-        "元智QS亞洲排名居臺灣非醫科私校第一 招生與育才成果亮",
-        "英國高等教育調查機構QS於11月3日公布2027亞洲大學排名，元智大學名列亞洲第247名，居臺灣非醫科私立大學第一名。元智近年招生與人才培育成果亮眼，大學分發入學持續100%滿招，學生...",
         "招生資訊",
         "招生考試",
         "116學年度 碩士班考試入學招生名額更新表(統計日期115/12/07)",
@@ -267,7 +266,7 @@
         "財務金融暨會計碩士班",
         "EMBA管理碩士在職專班"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "NCUE",
@@ -329,12 +328,13 @@
         "招生",
         "招生資訊網"
       ],
-      "state": "scanned"
+      "state": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "YunTech",
       "url": "https://www.yuntech.edu.tw/",
-      "hash": "255e8652e62ef3a8a88e9eefa5acaf21611432eca115f98aff47c00fa690e634",
+      "hash": "412ea68bc1d9360d25691913380218497a219da4676f6dd740427d2a8f8f61d9",
       "matches": [
         "Admissions",
         "Admissions",
@@ -354,11 +354,9 @@
         "線上成績單及證明書申請系統",
         "2027跨域創新設計整合國際研討會徵稿",
         "「2027跨域創新設計整合國際研討會」將於2027年3月12日(五)至13日(六） 在國立雲林科技大學舉行，即日起徵求...",
-        "116年大型機具報廢申請-116/1/1...",
-        "雲科大2027年3月17日就博會-自20...",
-        "念技職所拿獎學金-雲科大技職所招生中!"
+        "116年大型機具報廢申請-116/1/1..."
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "Tatung",
@@ -407,16 +405,18 @@
     {
       "name": "Tamkang",
       "url": "https://www.tku.edu.tw/",
-      "hash": "023a58026a2a4ec5deaed61fd199371a0780184fab9ed90dbfb55bddc475e069",
+      "hash": "cda0dbda73830a6439dc7c5b5a6f1828bdb7883e24e8d3002e19bba820cc91ae",
       "matches": [
         "招生資訊",
         "獎助學金申請",
         "招生訊息",
-        "【新住民入學招生】學士班、碩士班、博士班",
+        "【碩士在職專班】",
+        "報名日期：2026.12.01上午10時-2027.2.22中午12時",
+        "【分組報告三】走出大拜拜迷思 精準境外招生／國際事務副校長 包正豪",
         "水環系友會理監事聯席會議 選出2027年傑出系友",
         "學士 / 碩士班"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "National United University",
@@ -430,7 +430,7 @@
     {
       "name": "National Taiwan Ocean University",
       "url": "https://www.ntou.edu.tw/",
-      "hash": "c206b6ef0b44dedac06d853314e7d8c50cade4b7b99bc97b8a1107a6b54d03d2",
+      "hash": "6d763d27043154fb0aa92f302051f76c5efd49928b5174125342e482a96d7b99",
       "matches": [
         "永續發展碩士在職學位學程",
         "海洋政策碩士學位學程",
@@ -440,6 +440,7 @@
         "招生專區",
         "招生考試各項公告",
         "招生資訊",
+        "【學生兵役】116年上半年役男申請服一般替代役甄選作業規定。",
         "有關115年12月「宇泰講座」申請，將於12月20日中午12時截止收件，請欲提送之教師依限申請。",
         "招生資訊",
         "招生資訊",
@@ -463,11 +464,10 @@
         "【簡章】116學年度大學部招生_繁星推薦、申請入學及分發入學招生簡章資訊",
         "更多招生資訊",
         "轉知教育部「2027藝術才能專長領域輔導團年度研討會」徵稿訊息",
-        "轉知國立臺南大學「2027年國立臺南大學戲劇創作與應用學系『以演映心・以戲育人』（Reflecting Minds, Nurturing Lives）兒童／青少年戲劇與戲劇教育國際研討會」徵稿期限延長",
         "招生資訊",
         "招生資訊"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "National Dong Hwa University",
@@ -489,19 +489,20 @@
     {
       "name": "National Formosa University",
       "url": "https://www.nfu.edu.tw/",
-      "hash": "7a8003fb3355f97654ebfb0835ad2daddc08237645c4bb9c5539cb6ae8299101",
+      "hash": "982645bc0fe8c9e93f514f14ae9b8fecae9f809368f184215146a97af3861d57",
       "matches": [
         "招生資訊",
         "招生事務中心",
         "招生資訊",
+        "輔系及雙主修申請",
         "【教學業務組公告】115學年度第1學期最晚完成休、退學申請時間 The latest deadline for submitting leave of absence or withdrawal applications in the second semester of the 114th academic year",
         "【學雜費減免】115-2學雜費減免申請自115年12月14日上午09:00 至116年1月13日下午17:00止",
+        "【計畫徵求】國科會與奧地利國家科學基金會（NSTC-FWF）共同徵求2028年雙邊協議國際合作研究計畫，即日起受理申請！",
         "【校外轉知】國科會「2027年歐盟大型儀器培訓計畫（HERCULES）」自115年",
         "月1日起受理申請，校內收件截止日116年1月13日（星期三），逾期不予受理。",
-        "【計畫徵求】國科會與愛沙尼亞研究委員會（ETAg）共同徵求2027年臺愛雙邊合作人員交流互訪計畫",
-        "【計畫徵求】國科會「2027年臺德（NSTC-DAAD）青年暑期營計畫」自115年11月5日起受理申請，校內申請請於116年1月25日前完成"
+        "【計畫徵求】國科會與愛沙尼亞研究委員會（ETAg）共同徵求2027年臺愛雙邊合作人員交流互訪計畫"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "National Chin-Yi University of Technology",
@@ -528,9 +529,9 @@
     {
       "name": "Ming Chi University of Technology",
       "url": "https://www.mcut.edu.tw/",
-      "hash": "59b9bf29513f4aa19df75a8d3f89278f95d98958da070ddc55e5c4faac2fb179",
+      "hash": "0e551a8c11866b97b3e32f46ecc9a26e9d79c36b6636d3fce220c3ff9b45578b",
       "matches": [
-        "半導體材料與製程學士暨碩士學程",
+        "半導體材料與製程碩士學位學程",
         "國際企業管理碩士學位學程",
         "招生資訊網",
         "招生資訊",
@@ -543,7 +544,7 @@
         "博、碩士班甄試入學招生報名系統",
         "各學制招生試務資訊"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "Lunghwa University of Science and Technology",
@@ -615,14 +616,15 @@
     {
       "name": "Asia University",
       "url": "https://www.asia.edu.tw/",
-      "hash": "c3d23895bb7d228f308e1b756caf01ebe75964d6d82c3e82f5724e3b0852224a",
+      "hash": "7f37fbd4e65cc1939094880fc70ec17b8734cfbb04babd06d99a90bea6490e75",
       "matches": [
         "招生",
         "招生管道資訊",
         "招生處",
-        "招生訊息"
+        "招生訊息",
+        "本學期申請休、退學截止日"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "National University of Kaohsiung",
