@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-11T22:37:01.024158+00:00",
+  "checked": "2026-12-12T12:47:20.811754+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -288,7 +288,7 @@
         "【2027長庚大學高中生寒假營隊】 11/30 準時開搶！ 三天兩夜帶你提早體驗大學生活 醫學院 × 管理學院 × 工學院聯手出擊！ 走進大學頂尖實驗室與金融戰情室，親手做出專屬於你的實作成果！ 🔥 三大領域營隊，一次看懂怎麼選： 🔬 【生醫 × 顯微 × 探索營】 適合喜歡生物實驗、對醫藥衛生與生命科學感興趣的你！ ✔ 親手操作顯微鏡觀察生物標本、體驗發光細菌基因轉型 ✔ 進行模式生物「線蟲」實驗與小組成果發表&nbsp;&nbsp; &nbsp;📈 【AI企業領袖營】 適合對財經投資、企業管理、AI數據應用有興趣的你！ ✔ 坐進金融戰情室操作，用 Bloomberg 查行情、研究公司 ✔ 專車參訪長庚養生文化村，針對銀髮經濟進行黑客松提案&nbsp; &nbsp; 🤖 【智慧機器人自主導航挑戰營】 適合愛動手組裝、寫程式、對資訊與機電工程有興趣的你！ ✔ 從零組裝智慧自走車，學習 MakeCode 圖形化程式與超音波感測 ✔ 挑戰 HUSKYLENS 影像辨識與迷宮闖關綜合競賽",
         "環境部氣候變遷署116年度「補助溫室氣體減量管理及氣候變遷調適研究發展計畫」申請，請查照。"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "FCU",
@@ -326,19 +326,19 @@
         "招生資訊",
         "招生line@"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NKUST",
       "url": "https://www.nkust.edu.tw/",
-      "hash": "8f269b953311513d4788c2b20c40ba43fcad24fe9e22e800c375a68947bf9e97",
+      "hash": "ceea3dd3725cf9bdbd244a76c1eeb5a838d38b5f847e0dbfbd77a5b8998ffe44",
       "matches": [
         "招生",
         "招生資訊網",
+        "【可申請深耕獎勵金】115年高科大原民週-…",
         "【可申請深耕獎勵金】115年高科大原民週-…"
       ],
-      "state": "error",
-      "error": "<urlopen error timed out>"
+      "state": "changed"
     },
     {
       "name": "YunTech",
@@ -410,8 +410,7 @@
         "【116學年度】招生說明會",
         "申請教務文件"
       ],
-      "state": "error",
-      "error": "<urlopen error timed out>"
+      "state": "scanned"
     },
     {
       "name": "Tamkang",
@@ -479,7 +478,7 @@
         "招生資訊",
         "招生資訊"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "National Dong Hwa University",
@@ -592,8 +591,7 @@
         "招生活動",
         "大學申請入學各學系 備審資料指引"
       ],
-      "state": "error",
-      "error": "<urlopen error [Errno 111] Connection refused>"
+      "state": "scanned"
     },
     {
       "name": "Da-Yeh University",
