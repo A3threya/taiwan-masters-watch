@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14T02:51:05.880988+00:00",
+  "checked": "2026-12-14T23:45:55.385350+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -14,23 +14,21 @@
     {
       "name": "NTU",
       "url": "https://oia.ntu.edu.tw/",
-      "hash": "d1ae88c148aba4b71e0c91bef0819736841146553990c95d3f861a0aa663ffee",
+      "hash": "0363fe7d1ae20a6614a88b7e4fb79d6348daf97d85a1ce1231d120596f0d4b7a",
       "matches": [
         "申請臺大",
         "國科會辦理「2027年臺日青年科技人才交流計畫 ─ 選送博士生赴日研究案」即日起開放申請！",
         "2027 美國加州大學聖地牙哥分校 ISRP 暑期研究計畫開放申請中！",
-        "2027 NTU Global Pathways Program 臺大卓越啟航計畫開放申請中！",
         "2027 美國加州大學爾灣分校 UCInspire 計畫開放申請中！",
         "Online Info Session for 2027 Spring+ Programs",
         "國科會辦理「2027年臺德(NSTC-DAAD)青年暑期營計畫」即日起開放申請！",
         "Fulbright Test Waiver Program – 2027 年秋季入學免托福計畫正式開跑！",
         "✈️ 國科會辦理「2027年臺日青年科技人才交流－選送博士生赴日研究案」即日起開放申請！",
         "✈️ 2027 美國加州大學聖地牙哥分校 ISRP 暑期研究計畫申請公告（可獲得本校補助！）",
-        "✈️ 2027 NTU Global Pathways Program 臺大卓越啟航計畫開放申請中！（可獲得本校補助！）",
         "✈️ 2027 美國加州大學爾灣分校 UCInspire 計畫申請公告（可獲得本校補助！）",
         "【轉知】東京大學 Amgen Scholars Program 2027"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "NYCU",
@@ -94,7 +92,7 @@
     {
       "name": "NTUT",
       "url": "https://oia.ntut.edu.tw/",
-      "hash": "059031b8a954d1673295a0c1875dacc0da28dd8d0dfefb77692f0011ab795db2",
+      "hash": "3f24345bb60a873c761c1d347062178d30145b9ea69c068b35e10501d3705584",
       "matches": [
         "國科會學生補助申請/核銷",
         "外籍生招生",
@@ -130,7 +128,8 @@
         "Overseas Compatriot Student Admissions",
         "申請期間 | Application Period",
         "招生公告",
-        "【活動轉知】國立臺灣師範大學與美國UCLA保羅．弗雷勒研究所「暑期短期進修課程」招生說明會",
+        "【活動轉知】2027第十三屆探索台灣120h-醫起守護，環抱永續活動 One Health, One Planet, One Future",
+        "【實習公告 Internship Opportunities】台積公司招募日語／德語 AI 文件編輯實習生｜2027 年 1 月 20 日截止 Japanese and German AI Document Editor Interns | Apply by January 20, 2027",
         "招生公告",
         "本校115學年度第一階段單獨招收僑生及港澳生申請入學入學結果名單",
         "[外籍大學生] 115-2 北科大優秀外籍大學生-學業優異獎學金 申請公告 (申請期間：2027/01/19-26)",
@@ -140,9 +139,11 @@
         "【活動轉知】國立臺灣師範大學與美國UCLA保羅．弗雷勒研究所「暑期短期進修課程」招生說明會",
         "【韓國姊妹校活動】2027 韓國建國大學國際冬季課程（IWS 2027）開始報名囉！",
         "【活動轉知】2026-2027 新加坡名校升學講座與實地參訪計畫開放報名！",
+        "【實習公告 Internship Opportunities】台積公司招募日語／德語 AI 文件編輯實習生｜2027 年 1 月 20 日截止 Japanese and German AI Document Editor Interns | Apply by January 20, 2027",
         "南山人壽辦理「海外新星培育計畫」，申請期間為每年12月1日起至12月31日 止",
         "【活動公告】美國辛辛那提大學 2027招生說明會開放報名",
-        "【活動轉知】國立臺灣師範大學與美國UCLA保羅．弗雷勒研究所「暑期短期進修課程」招生說明會",
+        "【活動轉知】2027第十三屆探索台灣120h-醫起守護，環抱永續活動 One Health, One Planet, One Future",
+        "【實習公告 Internship Opportunities】台積公司招募日語／德語 AI 文件編輯實習生｜2027 年 1 月 20 日截止 Japanese and German AI Document Editor Interns | Apply by January 20, 2027",
         "國科會徵件：2028年歐盟大型儀器培訓計畫（HERCULES）(併 2027 年提前徵求)",
         "國科會徵件：2027年臺德(NSTC-DAAD)青年暑期營計畫(臺生赴德)自11月5日起受理申請",
         "國科會徵件：2027年臺愛(NSTC-ETAg)雙邊合作人員交流互訪計畫",
@@ -153,7 +154,7 @@
         "國際事務處活動 / 招生花絮",
         "招生/新生入學諮詢 E-mail："
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "NCU",
@@ -264,7 +265,7 @@
         "財務金融暨會計碩士班",
         "EMBA管理碩士在職專班"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NCUE",
@@ -274,25 +275,25 @@
         "招生資訊",
         "招生"
       ],
-      "state": "scanned"
+      "state": "error",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "name": "CGU",
       "url": "https://www.cgu.edu.tw/",
-      "hash": "367c297038213842a43c9135ec38a596facad7b9ef667a7b5cd5d6c9b2402564",
+      "hash": "e1647255cc8cbcd07350bdb262ba4e005fc0aeb27d0faad8d41c69c6c0439af9",
       "matches": [
         "招生資訊",
         "【開始報名】2027長庚大學高中生寒假營隊",
         "【2027長庚大學高中生寒假營隊】 11/30 準時開搶！ 三天兩夜帶你提早體驗大學生活 醫學院 × 管理學院 × 工學院聯手出擊！ 走進大學頂尖實驗室與金融戰情室，親手做出專屬於你的實作成果！ 🔥 三大領域營隊，一次看懂怎麼選： 🔬 【生醫 × 顯微 × 探索營】 適合喜歡生物實驗、對醫藥衛生與生命科學感興趣的你！ ✔ 親手操作顯微鏡觀察生物標本、體驗發光細菌基因轉型 ✔ 進行模式生物「線蟲」實驗與小組成果發表&nbsp;&nbsp; &nbsp;📈 【AI企業領袖營】 適合對財經投資、企業管理、AI數據應用有興趣的你！ ✔ 坐進金融戰情室操作，用 Bloomberg 查行情、研究公司 ✔ 專車參訪長庚養生文化村，針對銀髮經濟進行黑客松提案&nbsp; &nbsp; 🤖 【智慧機器人自主導航挑戰營】 適合愛動手組裝、寫程式、對資訊與機電工程有興趣的你！ ✔ 從零組裝智慧自走車，學習 MakeCode 圖形化程式與超音波感測 ✔ 挑戰 HUSKYLENS 影像辨識與迷宮闖關綜合競賽",
-        "教育部116年學海系列計畫甄選（限本國學生），敬請踴躍申請 。",
-        "環境部氣候變遷署116年度「補助溫室氣體減量管理及氣候變遷調適研究發展計畫」申請，請查照。"
+        "國科會116年度大批及相關專案計畫申請，徵求延長至116年1月14日(星期四)上午9點截止收件，逾期歉難受理，請查照。"
       ],
       "state": "changed"
     },
     {
       "name": "FCU",
       "url": "https://www.fcu.edu.tw/",
-      "hash": "a590a40d96b520f78fed3c1baffd6108600924735fb83b839f8f2822c3c22b6b",
+      "hash": "f0afa21382fc5a20f3da189ef7da076da52859b363ab8547b3975f733dd82111",
       "matches": [
         "招生總覽",
         "招生總覽",
@@ -307,17 +308,11 @@
         "【2027 逢甲大學共善創新競賽】報名開跑",
         "2027.05.21 (五）09:00 am ~ 17:30 pm",
         "【永續發展與社會責任處】學海築夢 / 新南向學海築夢 2027 暑期海外實習",
-        "116學年度國際科技與管理學院雙學士學位學程單獨招生",
-        "2026.11.06 (五）09:00 am ~ 2027.06.07 (一) 23:59 pm",
-        "招生事務處/招生行政組",
         "115學年度寒假轉學生招生網路報名",
         "招生事務處/招生行政組",
         "【2027 逢甲大學共善創新競賽】報名開跑",
         "2027.05.21 (五）09:00 am ~ 17:30 pm",
         "【永續發展與社會責任處】學海築夢 / 新南向學海築夢 2027 暑期海外實習",
-        "116學年度國際科技與管理學院雙學士學位學程單獨招生",
-        "2026.11.06 (五）09:00 am ~ 2027.06.07 (一) 23:59 pm",
-        "招生事務處/招生行政組",
         "逢甲大學攜手日本九州大學 啟動四系碩士雙聯學位學程",
         "逢甲大學工程與科學學院與日本九州大學總合理工學府（Kyushu University Interdisciplinary Graduate School of Engineering Sciences）於11月20日簽署碩士班雙聯學位學程協議。第一階段適用材料科學與工程學系、化學工程學系、環境工程與科學學系及光電科學與工程學系四系碩士班學生，學生在兩校共同指導下完成學業，可同時取得逢甲大學與九州大學的碩士學位。",
         "鼓勵學生於在學期間申請搭配具學分的實習課程，即早體驗職場，強化實務知識與能力，更要學生「好就業，就好業」。",
@@ -325,20 +320,18 @@
         "招生資訊",
         "招生line@"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "NKUST",
       "url": "https://www.nkust.edu.tw/",
-      "hash": "ceea3dd3725cf9bdbd244a76c1eeb5a838d38b5f847e0dbfbd77a5b8998ffe44",
+      "hash": "8f269b953311513d4788c2b20c40ba43fcad24fe9e22e800c375a68947bf9e97",
       "matches": [
         "招生",
         "招生資訊網",
-        "【可申請深耕獎勵金】115年高科大原民週-…",
         "【可申請深耕獎勵金】115年高科大原民週-…"
       ],
-      "state": "error",
-      "error": "<urlopen error timed out>"
+      "state": "changed"
     },
     {
       "name": "YunTech",
@@ -439,7 +432,7 @@
     {
       "name": "National Taiwan Ocean University",
       "url": "https://www.ntou.edu.tw/",
-      "hash": "e1fd13a55f04e890a6f33844741e95bd68c8a675c6416f67cd410d5fa6b9e705",
+      "hash": "931a41486be50345ff458cdf8f11dc177a18c5e936890f3b50b45379fe8ddf86",
       "matches": [
         "永續發展碩士在職學位學程",
         "海洋政策碩士學位學程",
@@ -473,7 +466,6 @@
         "【簡章】116學年度大學部招生_繁星推薦、申請入學及分發入學招生簡章資訊",
         "更多招生資訊",
         "轉知國立臺南大學「2027年國立臺南大學戲劇創作與應用學系『以演映心・以戲育人』兒童／青少年戲劇與戲劇教育國際研討會」徵稿期限訊息",
-        "​協助公告財團法人中華民國佛教慈濟慈善事業基金會2027年「慈青寒假志工體驗營」活動簡章及活動海報，敬請公告並轉知學生踴躍報名參加。",
         "轉知教育部「2027藝術才能專長領域輔導團年度研討會」徵稿訊息",
         "招生資訊",
         "招生資訊"
@@ -500,7 +492,7 @@
     {
       "name": "National Formosa University",
       "url": "https://www.nfu.edu.tw/",
-      "hash": "982645bc0fe8c9e93f514f14ae9b8fecae9f809368f184215146a97af3861d57",
+      "hash": "14a37b638fe5838b1129b0d7912c1c035b17bb8410944b6682815a1a42fdf598",
       "matches": [
         "招生資訊",
         "招生事務中心",
@@ -508,12 +500,13 @@
         "輔系及雙主修申請",
         "【教學業務組公告】115學年度第1學期最晚完成休、退學申請時間 The latest deadline for submitting leave of absence or withdrawal applications in the second semester of the 114th academic year",
         "【學雜費減免】115-2學雜費減免申請自115年12月14日上午09:00 至116年1月13日下午17:00止",
+        "財團法人中鼎教育基金會請本校協助推廣宣傳，並鼓勵大學院校本國籍與外國籍學研生組隊報名參加「2027第十三屆探索台灣120h－ 醫超守護，環抱永續」活動，請查照周知。",
+        "轉知財團法人中鼎教育基金會辦理「2027第七屆永續生活實驗室獎 Living Lab Project Awards」，請查照。",
         "【計畫徵求】國科會與奧地利國家科學基金會（NSTC-FWF）共同徵求2028年雙邊協議國際合作研究計畫，即日起受理申請！",
         "【校外轉知】國科會「2027年歐盟大型儀器培訓計畫（HERCULES）」自115年",
-        "月1日起受理申請，校內收件截止日116年1月13日（星期三），逾期不予受理。",
-        "【計畫徵求】國科會與愛沙尼亞研究委員會（ETAg）共同徵求2027年臺愛雙邊合作人員交流互訪計畫"
+        "月1日起受理申請，校內收件截止日116年1月13日（星期三），逾期不予受理。"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "National Chin-Yi University of Technology",
@@ -534,7 +527,7 @@
         "招生",
         "榮民就讀四技回流教育聯合招生"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "Ming Chi University of Technology",
