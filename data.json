@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T17:46:34.344778+00:00",
+  "checked": "2026-12-17T21:36:35.332110+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -30,7 +30,7 @@
         "✈️ 2027 美國加州大學爾灣分校 UCInspire 計畫申請公告（可獲得本校補助！）",
         "【轉知】東京大學 Amgen Scholars Program 2027"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NYCU",
@@ -330,7 +330,7 @@
         "招生資訊",
         "招生line@"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NKUST",
@@ -449,7 +449,7 @@
     {
       "name": "National Taiwan Ocean University",
       "url": "https://www.ntou.edu.tw/",
-      "hash": "ab633ff660cb61567347478cb5d7dd3d1775b88fbb9ecfa8860dcaa00816519e",
+      "hash": "c6e2cb8ff74f7fb2674de0586850cf78091ca0087e3e064f1280f4649dcef100",
       "matches": [
         "永續發展碩士在職學位學程",
         "海洋政策碩士學位學程",
@@ -459,6 +459,7 @@
         "招生專區",
         "招生考試各項公告",
         "招生資訊",
+        "內政部國土管理署「校外租屋學生申請租金補貼相關資訊」",
         "【博碩班】115學年度第1學期日間學制博碩士班畢業生辦理離校手續及領取學位證書注意事宜",
         "公告本校學士班暨碩士班學生申請116學年度逕修讀博士學位注意事宜",
         "115學年度第1學期日間學制學士班學生申請成績優異提前畢業注意事宜",
@@ -501,7 +502,7 @@
         "➟招生專區",
         "招生資訊"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "National Chi Nan University",
@@ -650,7 +651,7 @@
         "招生處",
         "招生訊息"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "National University of Kaohsiung",
