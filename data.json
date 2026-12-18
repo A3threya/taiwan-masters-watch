@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17T21:36:35.332110+00:00",
+  "checked": "2026-12-18T02:59:50.129182+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -345,7 +345,7 @@
     {
       "name": "YunTech",
       "url": "https://www.yuntech.edu.tw/",
-      "hash": "9b4693d175f560c7787b5ea44605baddc192878891f450861cae9d5c8633464d",
+      "hash": "d833f25cc2393c8530d0a541d3d7e18cdd63455d47d1022ded406f58446c33d6",
       "matches": [
         "Admissions",
         "Admissions",
@@ -366,16 +366,17 @@
         "一、本校通識中心訂於116年5月14日至115年5月15日假本校國際會議廳，舉辦「2027臺灣通識教育研討會暨臺灣通識教...",
         "2027跨域創新設計整合國際研討會徵稿",
         "「2027跨域創新設計整合國際研討會」將於2027年3月12日(五)至13日(六） 在國立雲林科技大學舉行，即日起徵求...",
+        "【2027雲科大推廣教育中心寒假營隊｜熱...",
+        "【2027 上半年｜雲科大推廣教育中心】...",
         "雲科大財務金融所碩士在職專班招生中(11...",
         "雲科大財務金融所碩士班入學招生中(不限科...",
         "中央研究院2027年「中央研究院年輕學者...",
         "NSTC 2027 Popular Sc...",
         "國科會116年度「科普活動計畫」，申請期...",
         "NSTC 2027 Engineerin...",
-        "NSTC 2027 Engineerin...",
-        "NSTC 2027 Grants for..."
+        "NSTC 2027 Engineerin..."
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "Tatung",
@@ -491,7 +492,7 @@
         "招生資訊",
         "招生資訊"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "National Dong Hwa University",
