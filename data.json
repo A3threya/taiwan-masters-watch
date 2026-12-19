@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19T11:14:42.286989+00:00",
+  "checked": "2026-12-19T16:12:26.843287+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -90,8 +90,7 @@
       "matches": [
         "Admission"
       ],
-      "state": "error",
-      "error": "<urlopen error timed out>"
+      "state": "scanned"
     },
     {
       "name": "NTUT",
@@ -190,8 +189,7 @@
       "url": "https://oia.ccu.edu.tw/",
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "matches": [],
-      "state": "error",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "state": "scanned"
     },
     {
       "name": "NSYSU",
@@ -294,8 +292,7 @@
         "【2027長庚大學高中生寒假營隊】 11/30 準時開搶！ 三天兩夜帶你提早體驗大學生活 醫學院 × 管理學院 × 工學院聯手出擊！ 走進大學頂尖實驗室與金融戰情室，親手做出專屬於你的實作成果！ 🔥 三大領域營隊，一次看懂怎麼選： 🔬 【生醫 × 顯微 × 探索營】 適合喜歡生物實驗、對醫藥衛生與生命科學感興趣的你！ ✔ 親手操作顯微鏡觀察生物標本、體驗發光細菌基因轉型 ✔ 進行模式生物「線蟲」實驗與小組成果發表&nbsp;&nbsp; &nbsp;📈 【AI企業領袖營】 適合對財經投資、企業管理、AI數據應用有興趣的你！ ✔ 坐進金融戰情室操作，用 Bloomberg 查行情、研究公司 ✔ 專車參訪長庚養生文化村，針對銀髮經濟進行黑客松提案&nbsp; &nbsp; 🤖 【智慧機器人自主導航挑戰營】 適合愛動手組裝、寫程式、對資訊與機電工程有興趣的你！ ✔ 從零組裝智慧自走車，學習 MakeCode 圖形化程式與超音波感測 ✔ 挑戰 HUSKYLENS 影像辨識與迷宮闖關綜合競賽",
         "中國醫藥大學雙語教學推動資源中心與學術交流基金會合辦「Taiwan to the World: 2027 寒假 EMI Mini Camp」，歡迎本校學生報名參加"
       ],
-      "state": "error",
-      "error": "<urlopen error timed out>"
+      "state": "scanned"
     },
     {
       "name": "FCU",
@@ -348,8 +345,7 @@
         "招生資訊網",
         "國立高雄科技大學行銷與流通管理系（以下簡稱高科大行銷系）今(2026)年迎來創系30週年，分別於10月17日及12月5日在臺北、高雄舉辦系慶活動，合計吸引逾300位歷屆系友、師長及在校生們共襄盛舉。其中，今年高齡80歲碩士在職專班第三屆學姊特別出席，與不同世代的系友們歡聚一堂，成為系慶中最動人的風景。從青澀學子到產業菁英，從職涯，一場跨越三十年的相聚，不僅串起共同的青春記憶，更見證學習不因年齡而止步、情誼不因歲月而褪色的教育傳承。"
       ],
-      "state": "error",
-      "error": "<urlopen error timed out>"
+      "state": "scanned"
     },
     {
       "name": "YunTech",
@@ -455,8 +451,7 @@
       "matches": [
         "招生平台"
       ],
-      "state": "error",
-      "error": "Remote end closed connection without response"
+      "state": "scanned"
     },
     {
       "name": "National Taiwan Ocean University",
@@ -503,8 +498,7 @@
         "招生資訊",
         "招生資訊"
       ],
-      "state": "error",
-      "error": "<urlopen error timed out>"
+      "state": "scanned"
     },
     {
       "name": "National Dong Hwa University",
@@ -605,8 +599,7 @@
         "招生專區",
         "ADMISSIONS"
       ],
-      "state": "error",
-      "error": "<urlopen error timed out>"
+      "state": "scanned"
     },
     {
       "name": "I-Shou University",
@@ -675,8 +668,7 @@
       "matches": [
         "招生訊息"
       ],
-      "state": "error",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "state": "scanned"
     },
     {
       "name": "National University of Tainan",
@@ -688,8 +680,7 @@
         "招生資訊",
         "更多招生資訊"
       ],
-      "state": "error",
-      "error": "<urlopen error timed out>"
+      "state": "scanned"
     }
   ]
 }
