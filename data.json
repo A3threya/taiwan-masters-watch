@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T13:44:15.111988+00:00",
+  "checked": "2026-12-21T23:54:02.065951+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -56,7 +56,7 @@
         "【獎學金】115學年度陽明交大陸在校生獎學金自2026年1月15日開放申請(3月15日中午12點截止)",
         "【課程】APRU全球高齡化微證書課程 APRU Mini Certificate in Global Aging 2027"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NTHU",
@@ -156,7 +156,7 @@
         "國際事務處活動 / 招生花絮",
         "招生/新生入學諮詢 E-mail："
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NCU",
@@ -230,7 +230,7 @@
         "【DS】International 2027 Spring Degree seeking Students Admission Result",
         "【OIA】Ripple | 2027 NCHU Open-Air Film Festival 🎥"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "YZU",
@@ -340,7 +340,7 @@
         "招生資訊網",
         "國立高雄科技大學行銷與流通管理系（以下簡稱高科大行銷系）今(2026)年迎來創系30週年，分別於10月17日及12月5日在臺北、高雄舉辦系慶活動，合計吸引逾300位歷屆系友、師長及在校生們共襄盛舉。其中，今年高齡80歲碩士在職專班第三屆學姊特別出席，與不同世代的系友們歡聚一堂，成為系慶中最動人的風景。從青澀學子到產業菁英，從職涯，一場跨越三十年的相聚，不僅串起共同的青春記憶，更見證學習不因年齡而止步、情誼不因歲月而褪色的教育傳承。"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "YunTech",
@@ -377,7 +377,7 @@
         "中央研究院2027年「中央研究院年輕學者...",
         "NSTC 2027 Popular Sc..."
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "Tatung",
@@ -495,7 +495,7 @@
         "招生資訊",
         "招生資訊"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "National Dong Hwa University",
@@ -648,15 +648,16 @@
     {
       "name": "Asia University",
       "url": "https://www.asia.edu.tw/",
-      "hash": "67ecc1b54b11da512a399f93528aa5c32bd0c2d2892b42a1627b0136528558d3",
+      "hash": "9f5f367e3420af806aaf3a83e068de77bb96ac0515e5f11ce8daac09d369f3ef",
       "matches": [
         "招生",
         "招生管道資訊",
         "招生處",
         "招生訊息",
-        "2026-12-27 ~ 2027-01-09"
+        "2026-12-27 ~ 2027-01-09",
+        "2027-01-01"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "National University of Kaohsiung",
