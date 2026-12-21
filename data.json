@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21T02:57:23.055726+00:00",
+  "checked": "2026-12-21T13:44:15.111988+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -36,7 +36,7 @@
     {
       "name": "NYCU",
       "url": "https://oia.nycu.edu.tw/",
-      "hash": "056c4aadfd011deb5de94eb99177793700d42cbf08a4458a8c0d297bd1af4e4a",
+      "hash": "0d05b8c8aadce663081cdada405904ec802b428a765d9e718ea636eb8c3d3f43",
       "matches": [
         "各領域計畫申請資訊",
         "UAAT國際年輕學者短期訪問獎助計畫 (115年計畫已於5月20日申請截止)",
@@ -54,9 +54,9 @@
         "【短期課程】UBC 2026 暑期課程獎學金申請_4/1申請截止",
         "116學年度(2027秋季班)起台南校區智慧科學暨綠能學院系所整併事",
         "【獎學金】115學年度陽明交大陸在校生獎學金自2026年1月15日開放申請(3月15日中午12點截止)",
-        "【活動】APRU 2027年第6屆亞太女性領導力導師計畫徵選公告 APWiL Mentoring Program 6th Cohort"
+        "【課程】APRU全球高齡化微證書課程 APRU Mini Certificate in Global Aging 2027"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "NTHU",
@@ -95,7 +95,7 @@
     {
       "name": "NTUT",
       "url": "https://oia.ntut.edu.tw/",
-      "hash": "c733faec653f681119b2686e9b9a6c851fa8157da6bb44983282b11a31d94606",
+      "hash": "20c7bf6a25ccb8e3c9c5c9c37a3b522c913d4b60ce14de564c499a13e5e0986b",
       "matches": [
         "國科會學生補助申請/核銷",
         "外籍生招生",
@@ -144,7 +144,7 @@
         "【實習公告 Internship Opportunities】台積公司招募日語／德語 AI 文件編輯實習生｜2027 年 1 月 20 日截止 Japanese and German AI Document Editor Interns | Apply by January 20, 2027",
         "南山人壽辦理「海外新星培育計畫」，申請期間為每年12月1日起至12月31日 止",
         "【活動公告】美國辛辛那提大學 2027招生說明會開放報名",
-        "【活動轉知】2027第十三屆探索台灣120h-醫起守護，環抱永續活動 One Health, One Planet, One Future",
+        "[研討會] 2027 NSTC-RSE Bilateral Symposium Registration Form 負責任人工智慧與永續創新生態系雙邊研討會",
         "【實習公告 Internship Opportunities】台積公司招募日語／德語 AI 文件編輯實習生｜2027 年 1 月 20 日截止 Japanese and German AI Document Editor Interns | Apply by January 20, 2027",
         "國科會徵件：2028年歐盟大型儀器培訓計畫（HERCULES）(併 2027 年提前徵求)",
         "國科會徵件：2027年臺德(NSTC-DAAD)青年暑期營計畫(臺生赴德)自11月5日起受理申請",
@@ -156,7 +156,7 @@
         "國際事務處活動 / 招生花絮",
         "招生/新生入學諮詢 E-mail："
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "NCU",
@@ -205,7 +205,7 @@
     {
       "name": "NCHU",
       "url": "https://oia.nchu.edu.tw/",
-      "hash": "d07d298849a4ac8209b22d4b818454b1f517e8e0cbfe7d7b517093513ce362fd",
+      "hash": "201a471ed68c8eaf168291bcffbe24e81a6d9e9cd407cd6537fa0dcd12cb670d",
       "matches": [
         "Application Procedure",
         "Nomination Application",
@@ -225,13 +225,12 @@
         "Nomination Application",
         "Application Information",
         "【DS】International 2027 Spring Degree seeking Students Admission Result",
-        "【OIA x Counseling Center】Mental Wellness Workshop Series (2026-2027)",
         "【OIA】2027 Fall Semester Outbound Exchange Students Result Announcement and Important Notes",
         "【OIA】The Result of Admitted Exchange Student for 2027 Spring Semester",
         "【DS】International 2027 Spring Degree seeking Students Admission Result",
         "【OIA】Ripple | 2027 NCHU Open-Air Film Festival 🎥"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "YZU",
@@ -294,7 +293,7 @@
         "從2022年底ChatGPT問世至今，人工智慧迅速進入企業決策核心，全球競爭延伸至AI管理新戰場！長庚大學校長湯明哲指出，台灣要從全球AI科技製造重鎮邁向國際競爭核心，必須從根本革新企業AI管理思維與領導人才培育。長庚大學以樹立全球AI高階管理教育新標竿為目標，由商管專業學院執行長劉順仁首倡、副校長李書行領軍，匯聚頂尖管理名師，歷時近千日推動AI EMBA教育革新，開創從「使用AI」到「駕馭AI」的教育新模式。課程吸引台大及美日名校碩士跨校進修，連兩年正取生報到率達100%。",
         "國科會徵求116年度智慧雨林產業創生補助計畫-智慧製造領域、智慧商業服務領域及健康照護領域申請"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "FCU",
@@ -330,25 +329,23 @@
         "招生資訊",
         "招生line@"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NKUST",
       "url": "https://www.nkust.edu.tw/",
-      "hash": "40157ca22df5dda2a30614932f1c35ade3cdd84b241b0f8ddc10579c20896375",
+      "hash": "e97e24018c368702d3820023a0d0a8b73eb73cf59827f7ee59d99a3abd7d74cf",
       "matches": [
         "招生",
         "招生資訊網",
-        "國立高雄科技大學行銷與流通管理系（以下簡稱高科大行銷系）今(2026)年迎來創系30週年，分別於10月17日及12月5日在臺北、高雄舉辦系慶活動，合計吸引逾300位歷屆系友、師長及在校生們共襄盛舉。其中，今年高齡80歲碩士在職專班第三屆學姊特別出席，與不同世代的系友們歡聚一堂，成為系慶中最動人的風景。從青澀學子到產業菁英，從職涯，一場跨越三十年的相聚，不僅串起共同的青春記憶，更見證學習不因年齡而止步、情誼不因歲月而褪色的教育傳承。",
-        "台灣人把日本當「補貨站」！2027消費關...",
-        "2027消費趨勢／全台一人戶衝破四成「台..."
+        "國立高雄科技大學行銷與流通管理系（以下簡稱高科大行銷系）今(2026)年迎來創系30週年，分別於10月17日及12月5日在臺北、高雄舉辦系慶活動，合計吸引逾300位歷屆系友、師長及在校生們共襄盛舉。其中，今年高齡80歲碩士在職專班第三屆學姊特別出席，與不同世代的系友們歡聚一堂，成為系慶中最動人的風景。從青澀學子到產業菁英，從職涯，一場跨越三十年的相聚，不僅串起共同的青春記憶，更見證學習不因年齡而止步、情誼不因歲月而褪色的教育傳承。"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "YunTech",
       "url": "https://www.yuntech.edu.tw/",
-      "hash": "6c0c53df3c0fdad2810ae58b8f5ca42c2b3e998e6b9c3aaaba8d47b20edd506e",
+      "hash": "981fd943337150482f479382bea29b3f4caa78deba307b3f8b4e42c2a534deff",
       "matches": [
         "Admissions",
         "Admissions",
@@ -366,6 +363,10 @@
         "招生資訊網",
         "高階管理碩士學位學程",
         "線上成績單及證明書申請系統",
+        "通識中心2027研討會徵稿，敬請踴躍賜稿",
+        "https://tgea2027.yuntech.edu.tw (https://tgea2027.yuntech.ed...",
+        "通識中心2027研討會徵稿，敬請踴躍賜稿",
+        "通識中心https://tgea2027.yuntech.edu.tw (https://tgea2027.yuntec...",
         "2027跨域創新設計整合國際研討會徵稿",
         "「2027跨域創新設計整合國際研討會」將於2027年3月12日(五)至13日(六） 在國立雲林科技大學舉行，即日起徵求...",
         "NSTC 2027 Call for P...",
@@ -374,9 +375,7 @@
         "雲科大財務金融所碩士在職專班招生中(11...",
         "雲科大財務金融所碩士班入學招生中(不限科...",
         "中央研究院2027年「中央研究院年輕學者...",
-        "NSTC 2027 Popular Sc...",
-        "國科會116年度「科普活動計畫」，申請期...",
-        "NSTC 2027 Engineerin..."
+        "NSTC 2027 Popular Sc..."
       ],
       "state": "changed"
     },
@@ -439,7 +438,7 @@
         "水環系友會理監事聯席會議 選出2027年傑出系友",
         "學士 / 碩士班"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "National United University",
@@ -453,7 +452,7 @@
     {
       "name": "National Taiwan Ocean University",
       "url": "https://www.ntou.edu.tw/",
-      "hash": "83bd58f25bcd6ce1bc28804c8c89a64f4ec744c82b4abecc38a39074dc0241d1",
+      "hash": "62de83be0ac616e4347f81692e3fe40daea8e1484441fb19e1476e3b3666acc6",
       "matches": [
         "永續發展碩士在職學位學程",
         "海洋政策碩士學位學程",
@@ -463,6 +462,7 @@
         "招生專區",
         "招生考試各項公告",
         "招生資訊",
+        "【重大公告】 【學生兵役】重要公告 116年1月1日起，97年次役男出境應先申請核准。",
         "內政部國土管理署「校外租屋學生申請租金補貼相關資訊」",
         "【博碩班】115學年度第1學期日間學制博碩士班畢業生辦理離校手續及領取學位證書注意事宜",
         "公告本校學士班暨碩士班學生申請116學年度逕修讀博士學位注意事宜",
@@ -489,6 +489,7 @@
         "招生資訊",
         "116學年度特殊選才招生_學生面試補助",
         "更多招生資訊",
+        "轉知文化部辦理「2027 Made In Taiwan-新人推薦特區」公開徵選，訊息公告。",
         "協助公告教育部青年發展署檢送「116年Young飛全球行動計畫申請簡章」，請惠予協助轉知宣傳，鼓勵青年踴躍提案申請。",
         "轉知教育部「2027藝術才能專長領域輔導團年度研討會」徵稿訊息",
         "招生資訊",
