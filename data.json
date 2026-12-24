@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T03:57:29.336468+00:00",
+  "checked": "2026-12-24T12:55:54.152786+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -96,7 +96,7 @@
     {
       "name": "NTUT",
       "url": "https://oia.ntut.edu.tw/",
-      "hash": "6844df02a013995f740e007a8effbf8bfd551c3ef37f8e0294855daa3998623a",
+      "hash": "1e548d2b44735e8721ff4ec890399d846a3a6a9bebe30a3d6d9ee58494101d38",
       "matches": [
         "國科會學生補助申請/核銷",
         "外籍生招生",
@@ -134,7 +134,6 @@
         "招生公告",
         "【轉知】【日本盟校獎學金】2027年秋季芝浦工業大學（SIT）亞洲碩士獎學金開放追加申請",
         "【活動轉知】2027第十三屆探索台灣120h-醫起守護，環抱永續活動 One Health, One Planet, One Future",
-        "【實習公告 Internship Opportunities】台積公司招募日語／德語 AI 文件編輯實習生｜2027 年 1 月 20 日截止 Japanese and German AI Document Editor Interns | Apply by January 20, 2027",
         "招生公告",
         "本校115學年度第一階段單獨招收僑生及港澳生申請入學入學結果名單",
         "[外籍大學生] 115-2 北科大優秀外籍大學生-學業優異獎學金 申請公告 (申請期間：2027/01/19-26)",
@@ -143,12 +142,10 @@
         "【轉知】【日本盟校獎學金】2027年秋季芝浦工業大學（SIT）亞洲碩士獎學金開放追加申請",
         "【活動轉知】國立臺灣師範大學與美國UCLA保羅．弗雷勒研究所「暑期短期進修課程」招生說明會",
         "【韓國姊妹校活動】2027 韓國建國大學國際冬季課程（IWS 2027）開始報名囉！",
-        "【活動轉知】2026-2027 新加坡名校升學講座與實地參訪計畫開放報名！",
         "【實習公告 Internship Opportunities】台積公司招募日語／德語 AI 文件編輯實習生｜2027 年 1 月 20 日截止 Japanese and German AI Document Editor Interns | Apply by January 20, 2027",
         "南山人壽辦理「海外新星培育計畫」，申請期間為每年12月1日起至12月31日 止",
         "【活動公告】美國辛辛那提大學 2027招生說明會開放報名",
         "【轉知】【日本盟校獎學金】2027年秋季芝浦工業大學（SIT）亞洲碩士獎學金開放追加申請",
-        "[研討會] 2027 NSTC-RSE Bilateral Symposium Registration Form 負責任人工智慧與永續創新生態系雙邊研討會",
         "【實習公告 Internship Opportunities】台積公司招募日語／德語 AI 文件編輯實習生｜2027 年 1 月 20 日截止 Japanese and German AI Document Editor Interns | Apply by January 20, 2027",
         "國科會徵件：2027年促進歐洲健康研究領域與腦健康跨國多邊合作計畫",
         "國科會徵件：2028年歐盟大型儀器培訓計畫（HERCULES）(併 2027 年提前徵求)",
@@ -209,7 +206,7 @@
     {
       "name": "NCHU",
       "url": "https://oia.nchu.edu.tw/",
-      "hash": "201a471ed68c8eaf168291bcffbe24e81a6d9e9cd407cd6537fa0dcd12cb670d",
+      "hash": "7d8c3878531ef7c1a88a55eff79ec22b9f27cc82c1534a0178c3fcc1800b0847",
       "matches": [
         "Application Procedure",
         "Nomination Application",
@@ -228,13 +225,14 @@
         "Application Information",
         "Nomination Application",
         "Application Information",
+        "Degree-seeking Program: International Students Application Procedure",
         "【DS】International 2027 Spring Degree seeking Students Admission Result",
         "【OIA】2027 Fall Semester Outbound Exchange Students Result Announcement and Important Notes",
         "【OIA】The Result of Admitted Exchange Student for 2027 Spring Semester",
         "【DS】International 2027 Spring Degree seeking Students Admission Result",
         "【OIA】Ripple | 2027 NCHU Open-Air Film Festival 🎥"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "YZU",
@@ -342,7 +340,8 @@
         "招生",
         "招生資訊網"
       ],
-      "state": "scanned"
+      "state": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "YunTech",
@@ -373,7 +372,7 @@
         "【2027雲科大推廣教育中心寒假營隊｜熱...",
         "【2027 上半年｜雲科大推廣教育中心】..."
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "Tatung",
@@ -491,7 +490,7 @@
         "招生資訊",
         "招生資訊"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "National Dong Hwa University",
@@ -612,7 +611,8 @@
         "招生活動",
         "大學申請入學各學系 備審資料指引"
       ],
-      "state": "scanned"
+      "state": "error",
+      "error": "<urlopen error [Errno 111] Connection refused>"
     },
     {
       "name": "Da-Yeh University",
