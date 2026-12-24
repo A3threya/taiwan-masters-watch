@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T12:55:54.152786+00:00",
+  "checked": "2026-12-24T22:18:49.218656+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -14,7 +14,7 @@
     {
       "name": "NTU",
       "url": "https://oia.ntu.edu.tw/",
-      "hash": "b30180bb8f086e9c0af841c6bb91a3d3ea4b81b541d46edca2da69c0d6ce8152",
+      "hash": "a496c0e1b864703700fe38a9f815a78bd949ffbafde2c5172f0767a8b8c07d3b",
       "matches": [
         "申請臺大",
         "2027 AI Talent+ 計畫開放申請中！",
@@ -29,10 +29,9 @@
         "【轉知】2027 以色列耶路撒冷希伯來大學Summer Science Internship Program",
         "[徵才] 2027年「教育部補助臺灣優華語計畫」華語教學助理赴國外學校任教甄選公告-美國印第安納大學",
         "[徵才] 2027年「教育部補助臺灣優華語計畫」華語教學助理赴國外學校任教甄選公告-挪威奧斯陸大學",
-        "✈️ 國科會辦理「2027年臺日青年科技人才交流－選送博士生赴日研究案」即日起開放申請！",
-        "✈️ 2027 美國加州大學聖地牙哥分校 ISRP 暑期研究計畫申請公告（可獲得本校補助！）"
+        "✈️ 國科會辦理「2027年臺日青年科技人才交流－選送博士生赴日研究案」即日起開放申請！"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "NYCU",
@@ -157,7 +156,7 @@
         "國際事務處活動 / 招生花絮",
         "招生/新生入學諮詢 E-mail："
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NCU",
@@ -232,7 +231,7 @@
         "【DS】International 2027 Spring Degree seeking Students Admission Result",
         "【OIA】Ripple | 2027 NCHU Open-Air Film Festival 🎥"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "YZU",
@@ -299,7 +298,7 @@
     {
       "name": "FCU",
       "url": "https://www.fcu.edu.tw/",
-      "hash": "eca1932c1a3811d706b2597dec65d50cba4cb6c465d3e95f93d4fa83e980fc30",
+      "hash": "ec8826853e8110608eebc573d2a3588bd1a83a0ce1b3b20cd19213f28f7ee51b",
       "matches": [
         "招生總覽",
         "招生總覽",
@@ -316,6 +315,8 @@
         "2027.01.07 (四）10:00 am ~ 15:30 pm",
         "2027 第九屆逢甲大學英語簡報比賽",
         "2027.04.02 (五）13:00 pm ~ 17:00 pm",
+        "【2027 逢甲大學共善創新競賽】報名開跑",
+        "2027.05.21 (五）09:00 am ~ 17:30 pm",
         "116學年度碩士班考試入學招生",
         "2026.12.22 (二）09:00 am ~ 2027.03.04 (四) 23:59 pm",
         "招生事務處/招生行政組",
@@ -323,6 +324,8 @@
         "2027.01.07 (四）10:00 am ~ 15:30 pm",
         "2027 第九屆逢甲大學英語簡報比賽",
         "2027.04.02 (五）13:00 pm ~ 17:00 pm",
+        "【2027 逢甲大學共善創新競賽】報名開跑",
+        "2027.05.21 (五）09:00 am ~ 17:30 pm",
         "逢甲大學攜手日本九州大學 啟動四系碩士雙聯學位學程",
         "逢甲大學工程與科學學院與日本九州大學總合理工學府（Kyushu University Interdisciplinary Graduate School of Engineering Sciences）於11月20日簽署碩士班雙聯學位學程協議。第一階段適用材料科學與工程學系、化學工程學系、環境工程與科學學系及光電科學與工程學系四系碩士班學生，學生在兩校共同指導下完成學業，可同時取得逢甲大學與九州大學的碩士學位。",
         "鼓勵學生於在學期間申請搭配具學分的實習課程，即早體驗職場，強化實務知識與能力，更要學生「好就業，就好業」。",
@@ -330,7 +333,7 @@
         "招生資訊",
         "招生line@"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "NKUST",
@@ -340,8 +343,7 @@
         "招生",
         "招生資訊網"
       ],
-      "state": "error",
-      "error": "<urlopen error timed out>"
+      "state": "scanned"
     },
     {
       "name": "YunTech",
@@ -611,8 +613,7 @@
         "招生活動",
         "大學申請入學各學系 備審資料指引"
       ],
-      "state": "error",
-      "error": "<urlopen error [Errno 111] Connection refused>"
+      "state": "scanned"
     },
     {
       "name": "Da-Yeh University",
@@ -648,16 +649,17 @@
     {
       "name": "Asia University",
       "url": "https://www.asia.edu.tw/",
-      "hash": "9f5f367e3420af806aaf3a83e068de77bb96ac0515e5f11ce8daac09d369f3ef",
+      "hash": "d745d236086dd96aeb3033443f944e248ff6f744d4a0679621c4e17b2a199f57",
       "matches": [
         "招生",
         "招生管道資訊",
         "招生處",
         "招生訊息",
         "2026-12-27 ~ 2027-01-09",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-10"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "National University of Kaohsiung",
