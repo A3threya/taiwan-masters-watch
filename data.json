@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T22:18:49.218656+00:00",
+  "checked": "2026-12-25T03:43:40.835345+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -31,7 +31,7 @@
         "[徵才] 2027年「教育部補助臺灣優華語計畫」華語教學助理赴國外學校任教甄選公告-挪威奧斯陸大學",
         "✈️ 國科會辦理「2027年臺日青年科技人才交流－選送博士生赴日研究案」即日起開放申請！"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NYCU",
@@ -333,7 +333,7 @@
         "招生資訊",
         "招生line@"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NKUST",
@@ -343,7 +343,8 @@
         "招生",
         "招生資訊網"
       ],
-      "state": "scanned"
+      "state": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "YunTech",
@@ -541,11 +542,15 @@
     {
       "name": "National Chin-Yi University of Technology",
       "url": "https://www.ncut.edu.tw/",
-      "hash": "747480c370a331dadf0de60bdbe8cc5cc2ad6bb1fe96711032f83c16d6492e0d",
+      "hash": "3204e95dc0fc1c3c505170003f1c1f7d10978f284876bb61663f8415d8fd78cd",
       "matches": [
-        "招生資訊"
+        "招生訊息",
+        "招生訊息",
+        "招生訊息",
+        "招生訊息",
+        "招生訊息"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "Southern Taiwan University of Science and Technology",
@@ -659,7 +664,7 @@
         "2027-01-01",
         "2027-01-10"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "National University of Kaohsiung",
