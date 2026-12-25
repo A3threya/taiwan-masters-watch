@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T12:47:21.720290+00:00",
+  "checked": "2026-12-25T22:16:44.695865+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -344,7 +344,7 @@
         "招生資訊網",
         "旅遊業今年如洗「三溫暖」！2027卡位「..."
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "YunTech",
@@ -546,7 +546,7 @@
       "matches": [
         "招生資訊"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "Southern Taiwan University of Science and Technology",
@@ -650,7 +650,7 @@
     {
       "name": "Asia University",
       "url": "https://www.asia.edu.tw/",
-      "hash": "d745d236086dd96aeb3033443f944e248ff6f744d4a0679621c4e17b2a199f57",
+      "hash": "538c6e20df3f1081ab19170f42fab47bd40ef285a3837b3ce56fa7dadc2d5757",
       "matches": [
         "招生",
         "招生管道資訊",
@@ -658,9 +658,10 @@
         "招生訊息",
         "2026-12-27 ~ 2027-01-09",
         "2027-01-01",
-        "2027-01-10"
+        "2027-01-10",
+        "2027-01-11"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "National University of Kaohsiung",
