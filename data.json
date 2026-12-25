@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T03:43:40.835345+00:00",
+  "checked": "2026-12-25T12:47:21.720290+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -338,13 +338,13 @@
     {
       "name": "NKUST",
       "url": "https://www.nkust.edu.tw/",
-      "hash": "e9d3dbd2205b1e456a44fbf01dbe322be26de60e65a75cb3a4dfe0f54b7fbef8",
+      "hash": "20b33a98a5cda950ee457515ea89fff1189a0e60d3ab7addefd2ee8dd471fad5",
       "matches": [
         "招生",
-        "招生資訊網"
+        "招生資訊網",
+        "旅遊業今年如洗「三溫暖」！2027卡位「..."
       ],
-      "state": "error",
-      "error": "<urlopen error timed out>"
+      "state": "changed"
     },
     {
       "name": "YunTech",
@@ -542,13 +542,9 @@
     {
       "name": "National Chin-Yi University of Technology",
       "url": "https://www.ncut.edu.tw/",
-      "hash": "3204e95dc0fc1c3c505170003f1c1f7d10978f284876bb61663f8415d8fd78cd",
+      "hash": "747480c370a331dadf0de60bdbe8cc5cc2ad6bb1fe96711032f83c16d6492e0d",
       "matches": [
-        "招生訊息",
-        "招生訊息",
-        "招生訊息",
-        "招生訊息",
-        "招生訊息"
+        "招生資訊"
       ],
       "state": "changed"
     },
