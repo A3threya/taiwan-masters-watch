@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-26T12:03:44.334276+00:00",
+  "checked": "2026-12-26T21:11:38.888461+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -344,8 +344,7 @@
         "招生資訊網",
         "旅遊業今年如洗「三溫暖」！2027卡位「..."
       ],
-      "state": "error",
-      "error": "<urlopen error timed out>"
+      "state": "scanned"
     },
     {
       "name": "YunTech",
@@ -451,7 +450,7 @@
     {
       "name": "National Taiwan Ocean University",
       "url": "https://www.ntou.edu.tw/",
-      "hash": "dfa41ca6bb9808e0e89d18fb0dfc06b13318bc612a1938ea29ead12377fbd37b",
+      "hash": "3abc63c091c79ac25da4701f21528fa8ed3b2c18d460b73b503c55ac787741ee",
       "matches": [
         "永續發展碩士在職學位學程",
         "海洋政策碩士學位學程",
@@ -485,7 +484,7 @@
         "招生資訊",
         "【簡章】116學年度四技二專「技優保送」、「甄選入學」招生簡章資訊",
         "招生資訊",
-        "【考試】116學年度特殊選才招生_初試合格名單(非最後榜單)、複試時間地點、及注意事項(115.11.27更正電機系面試時間)",
+        "116學年度特殊選才招生_學生面試補助",
         "更多招生資訊",
         "協助公告財團法人中華民國佛教慈濟慈善事業基金會轉知「2027國際華語文伴學計畫」青年志工招募資訊，並鼓勵學生踴躍報名參與。",
         "轉知文化部辦理「2027 Made In Taiwan-新人推薦特區」公開徵選，訊息公告。",
@@ -494,7 +493,7 @@
         "招生資訊",
         "招生資訊"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "National Dong Hwa University",
@@ -671,7 +670,8 @@
       "matches": [
         "招生訊息"
       ],
-      "state": "scanned"
+      "state": "error",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "name": "National University of Tainan",
