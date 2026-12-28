@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T03:43:58.533030+00:00",
+  "checked": "2026-12-28T15:00:13.360254+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -14,9 +14,10 @@
     {
       "name": "NTU",
       "url": "https://oia.ntu.edu.tw/",
-      "hash": "e9552e6d7b977f9d81ab38d34f319ae144236bd0d59f5fcc8be2c3caf208c4c4",
+      "hash": "7927f239744c28546990c35ec124c780624bde1cd8cbce5adceb9ec9cff1e978",
       "matches": [
         "申請臺大",
+        "2027 香港大學暑期研究實習計畫開放申請中！",
         "2027 美國聖路易華盛頓大學暑期研究實習計畫開放報名中！",
         "2027 AI Talent+ 計畫開放申請中！",
         "2027 臺大國際引水人計畫正式開放報名！: 1月4日(一)截止",
@@ -24,13 +25,12 @@
         "2027 美國加州大學聖地牙哥分校 ISRP 暑期研究計畫開放申請中！",
         "2027 美國加州大學爾灣分校 UCInspire 計畫開放申請中！",
         "Online Info Session for 2027 Spring+ Programs",
-        "國科會辦理「2027年臺德(NSTC-DAAD)青年暑期營計畫」即日起開放申請！",
-        "✈️ 2027 美國聖路易華盛頓大學暑期研究實習計畫開放報名中！",
+        "✈️ 2027 香港大學暑期研究實習計畫開放申請中！（提供獎學金及機票住宿補助）",
+        "✈️ 2027 美國聖路易華盛頓大學暑期研究實習計畫開放報名中！（提供補助及住宿）",
         "✈️ 2027 AI Talent+ 計畫開放申請中（可獲得本校補助！）",
         "【轉知】2027 以色列耶路撒冷希伯來大學Summer Science Internship Program",
         "[徵才] 2027年「教育部補助臺灣優華語計畫」華語教學助理赴國外學校任教甄選公告-美國印第安納大學",
-        "[徵才] 2027年「教育部補助臺灣優華語計畫」華語教學助理赴國外學校任教甄選公告-挪威奧斯陸大學",
-        "✈️ 國科會辦理「2027年臺日青年科技人才交流－選送博士生赴日研究案」即日起開放申請！"
+        "[徵才] 2027年「教育部補助臺灣優華語計畫」華語教學助理赴國外學校任教甄選公告-挪威奧斯陸大學"
       ],
       "state": "changed"
     },
@@ -57,7 +57,7 @@
         "【獎學金】116學年度陽明交大陸在校生獎學金自2027年1月15日開放申請(3月15日中午12點截止)",
         "【課程】APRU全球高齡化微證書課程 APRU Mini Certificate in Global Aging 2027"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NTHU",
@@ -96,7 +96,7 @@
     {
       "name": "NTUT",
       "url": "https://oia.ntut.edu.tw/",
-      "hash": "1e548d2b44735e8721ff4ec890399d846a3a6a9bebe30a3d6d9ee58494101d38",
+      "hash": "6caaa9838410de6a41c7efcaba22c514d2e4cd13ad97b6d19a10c8c26d871de9",
       "matches": [
         "國科會學生補助申請/核銷",
         "外籍生招生",
@@ -112,6 +112,7 @@
         "僑生及港澳生申請入學單獨招生",
         "2027年秋季班",
         "外籍生申請入學",
+        "2027年春季班",
         "🟢 開放申請中",
         "2027（116學年度）秋季班",
         "Fall 2027 · September Entry",
@@ -157,7 +158,7 @@
         "國際事務處活動 / 招生花絮",
         "招生/新生入學諮詢 E-mail："
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "NCU",
@@ -237,7 +238,7 @@
     {
       "name": "YZU",
       "url": "https://www.yzu.edu.tw/",
-      "hash": "f11d68792983b41fd4a693d29ec0399adee6435f9e3c4e2f73db241b954e656e",
+      "hash": "91dd1a8f519521fdb3fe89eba5bb07cd48b3b401c62d342b366bf450dd284e3e",
       "matches": [
         "招生專區",
         "招生資訊",
@@ -256,7 +257,6 @@
         "招生資訊",
         "招生考試",
         "元智大學 招生報名查詢系統【網路報名】操作說明-116博士班",
-        "元智大學 招生報名查詢系統【網路報名】操作說明-116新住民入學(學士班、碩士班、碩士在職專班、博士班)",
         "更多招生資訊",
         "招生資訊",
         "新住民招生",
@@ -267,7 +267,7 @@
         "財務金融暨會計碩士班",
         "EMBA管理碩士在職專班"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "NCUE",
@@ -339,18 +339,17 @@
     {
       "name": "NKUST",
       "url": "https://www.nkust.edu.tw/",
-      "hash": "20b33a98a5cda950ee457515ea89fff1189a0e60d3ab7addefd2ee8dd471fad5",
+      "hash": "e9d3dbd2205b1e456a44fbf01dbe322be26de60e65a75cb3a4dfe0f54b7fbef8",
       "matches": [
         "招生",
-        "招生資訊網",
-        "旅遊業今年如洗「三溫暖」！2027卡位「..."
+        "招生資訊網"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "YunTech",
       "url": "https://www.yuntech.edu.tw/",
-      "hash": "bb0096e8273f3acd6525a055d07dcd041caea2335c264a4aed00851247a5b7ab",
+      "hash": "819de8724cb46ad665c4517f189f6c7781707f554ce0dc519f41da22d9d0535d",
       "matches": [
         "Admissions",
         "Admissions",
@@ -368,12 +367,13 @@
         "招生資訊網",
         "高階管理碩士學位學程",
         "線上成績單及證明書申請系統",
+        "通識中心https://tgea2027.yuntech.edu.tw (https://tgea2027.yuntec...",
         "2027跨域創新設計整合國際研討會徵稿",
         "「2027跨域創新設計整合國際研討會」將於2027年3月12日(五)至13日(六） 在國立雲林科技大學舉行，即日起徵求...",
+        "NSTC 2027 Call for A...",
         "雲科大應外系碩士班熱烈招生中~高額獎學金...",
         "雲科大應外系碩士在職專班誠摯歡迎您的加入",
-        "NSTC 2027 Call for P...",
-        "【2027雲科大推廣教育中心寒假營隊｜熱..."
+        "NSTC 2027 Call for P..."
       ],
       "state": "changed"
     },
@@ -418,7 +418,7 @@
         "賀！2027「THE跨學科科學排名」中原大學榮登",
         "申請教務文件"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "Tamkang",
@@ -450,7 +450,7 @@
     {
       "name": "National Taiwan Ocean University",
       "url": "https://www.ntou.edu.tw/",
-      "hash": "3abc63c091c79ac25da4701f21528fa8ed3b2c18d460b73b503c55ac787741ee",
+      "hash": "a59d1cc0d77f3fb814903f4ac16a17225e0f01db4e67d0c6afe343fd56ceb8d0",
       "matches": [
         "永續發展碩士在職學位學程",
         "海洋政策碩士學位學程",
@@ -489,11 +489,10 @@
         "協助公告財團法人中華民國佛教慈濟慈善事業基金會轉知「2027國際華語文伴學計畫」青年志工招募資訊，並鼓勵學生踴躍報名參與。",
         "轉知文化部辦理「2027 Made In Taiwan-新人推薦特區」公開徵選，訊息公告。",
         "協助公告財團法人伊甸社會福利基金會2027第一期『線上志工服務-雲志工/雲端說故事』招募中，敬請協助公告及轉知學生踴躍報名。",
-        "轉知教育部「2027藝術才能專長領域輔導團年度研討會」徵稿訊息",
         "招生資訊",
         "招生資訊"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "National Dong Hwa University",
