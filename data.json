@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T13:19:07.040902+00:00",
+  "checked": "2026-12-30T23:37:59.012322+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -14,7 +14,7 @@
     {
       "name": "NTU",
       "url": "https://oia.ntu.edu.tw/",
-      "hash": "75dbf06e72eca151ad539daa75f49f77007fe2924d9dfc30bd0257fe227d4f7c",
+      "hash": "c50d5ae04e9058a9eb0fbfc6d6279dde76ce740529c912100aa2906609aacd8f",
       "matches": [
         "申請臺大",
         "2027 香港大學暑期研究實習計畫開放申請中！",
@@ -30,10 +30,9 @@
         "✈️ 2027 香港大學暑期研究實習計畫開放申請中！（提供獎學金及機票住宿補助）",
         "✈️ 2027 美國聖路易華盛頓大學暑期研究實習計畫開放報名中！（提供補助及住宿）",
         "✈️ 2027 AI Talent+ 計畫開放申請中（可獲得本校補助！）",
-        "【轉知】2027 以色列耶路撒冷希伯來大學Summer Science Internship Program",
-        "[徵才] 2027年「教育部補助臺灣優華語計畫」華語教學助理赴國外學校任教甄選公告-美國印第安納大學"
+        "【轉知】2027 以色列耶路撒冷希伯來大學Summer Science Internship Program"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "NYCU",
@@ -97,7 +96,7 @@
     {
       "name": "NTUT",
       "url": "https://oia.ntut.edu.tw/",
-      "hash": "d70c56c9774b088474eefeace2453504f07854059b2898c7cad20b739c50c601",
+      "hash": "02fac7c36750751b38a56b3e5b78d2914da4755ff807b6e937fdef0e70921003",
       "matches": [
         "國科會學生補助申請/核銷",
         "外籍生招生",
@@ -143,7 +142,6 @@
         "南山人壽辦理「海外新星培育計畫」，申請期間為每年12月1日起至12月31日 止",
         "【轉知】【日本盟校獎學金】2027年秋季芝浦工業大學（SIT）亞洲碩士獎學金開放追加申請",
         "【活動轉知】國立臺灣師範大學與美國UCLA保羅．弗雷勒研究所「暑期短期進修課程」招生說明會",
-        "【韓國姊妹校活動】2027 韓國建國大學國際冬季課程（IWS 2027）開始報名囉！",
         "【徵才資訊 Career Opportunities】 WSP 2027 工程實習生及畢業生招募 Internship & Graduate Recruitment",
         "【實習公告 Internship Opportunities】台積公司招募日語／德語 AI 文件編輯實習生｜2027 年 1 月 20 日截止 Japanese and German AI Document Editor Interns | Apply by January 20, 2027",
         "【活動公告】美國辛辛那提大學 2027招生說明會開放報名",
@@ -268,7 +266,7 @@
         "財務金融暨會計碩士班",
         "EMBA管理碩士在職專班"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NCUE",
@@ -296,7 +294,7 @@
         "2027新年快樂！",
         "116年度「國家人權博物館研究徵件」 自即日起116年至1月7日線上受理申請，請查照。"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "FCU",
@@ -335,17 +333,20 @@
         "招生資訊",
         "招生line@"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NKUST",
       "url": "https://www.nkust.edu.tw/",
-      "hash": "e9d3dbd2205b1e456a44fbf01dbe322be26de60e65a75cb3a4dfe0f54b7fbef8",
+      "hash": "184ded16a193e8a0687041c2346f98e1597fbdce92c2c26e51eea244bf19de58",
       "matches": [
         "招生",
-        "招生資訊網"
+        "招生資訊網",
+        "2027-01-13",
+        "2027新加坡頂尖大學短期參訪團",
+        "2027-01-12"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "YunTech",
@@ -451,7 +452,7 @@
     {
       "name": "National Taiwan Ocean University",
       "url": "https://www.ntou.edu.tw/",
-      "hash": "bc9fa980986e448ec990aa6ebad3e60893d7f57fc913da63248ccbce11e8ec68",
+      "hash": "a1d90e46d3227977981c45c4ab5af729f96b47b2869fc1c94d945569ab0e0241",
       "matches": [
         "永續發展碩士在職學位學程",
         "海洋政策碩士學位學程",
@@ -472,6 +473,8 @@
         "招生資訊",
         "【簡章】【2027年海洋科學營】即日起開放報名至2026/12/11(星期五)下午5時，額滿為止！",
         "招生資訊",
+        "【遞補】公告本校116學年度博、碩士班甄試入學招生考試【第2次備取生遞補順序名單】及其他注意事項。",
+        "招生資訊",
         "115學年度寒假轉學生招生考試報名審查通過人數",
         "招生資訊",
         "【榜單】【116學年度特殊選才招生考試】錄取名單",
@@ -483,8 +486,6 @@
         "【簡章】116學年度「四技二專」特殊選才(青年儲蓄帳戶組)聯合招生_重要日程表及考生須知",
         "招生資訊",
         "【簡章】116學年度四技二專「技優保送」、「甄選入學」招生簡章資訊",
-        "招生資訊",
-        "116學年度特殊選才招生_學生面試補助",
         "更多招生資訊",
         "轉知衛武營國家藝術文化中心「2027衛武營音樂營」報名資訊",
         "轉知教育部「2027藝術才能專長領域輔導團年度研討會」徵稿訊息",
@@ -658,7 +659,7 @@
         "2027-01-10",
         "2027-01-11"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "National University of Kaohsiung",
