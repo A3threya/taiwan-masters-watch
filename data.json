@@ -1,15 +1,16 @@
 {
-  "checked": "2026-12-31T13:38:05.389614+00:00",
+  "checked": "2026-12-31T22:56:07.191755+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
       "url": "https://www.studyintaiwan.org/how-to-apply/program",
-      "hash": "20cae9d9f4a4b99116585edf2648665c76925d5d3422ba58c74c23b8ffd75b3c",
+      "hash": "d58ac3f63482fce7421e0c0132706e0be5678c99999b006d9bc391f98bdd5e35",
       "matches": [
         "Computer applications",
-        "Computer applications"
+        "Computer applications",
+        "Copyright © 2027 Study in Taiwan All Rights Reserved"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "NTU",
@@ -34,12 +35,12 @@
         "【轉知】2027 以色列耶路撒冷希伯來大學Summer Science Internship Program",
         "[徵才] 2027年「教育部補助臺灣優華語計畫」華語教學助理赴國外學校任教甄選公告-美國印第安納大學"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NYCU",
       "url": "https://oia.nycu.edu.tw/",
-      "hash": "372ee0e43fbf9130ddee7d7c12a2d80f3ce29764e40d82f88612f48ecda00cb6",
+      "hash": "d6f88036a1ec8712d4c0a9692a3d0f918267b6563f0a64da50c0f47ef98ab0f9",
       "matches": [
         "各領域計畫申請資訊",
         "UAAT國際年輕學者短期訪問獎助計畫 (115年計畫已於5月20日申請截止)",
@@ -51,15 +52,15 @@
         "申請資訊",
         "申請資訊",
         "申請資訊",
-        "【短期課程】2026/2027年姐妹校短期課程",
         "【計畫申請階段】學海築夢計畫懶人包--計畫主持人篇 (116年度第一梯次)",
+        "【實習】臺達電子歐洲荷蘭總部2027海外專業實習計畫公告",
         "(轉知)韓國浦項工科大學（POSTECH）2027/2028 學年度「全球青年領袖計畫（GYLP）」獎學金交換申請資訊",
         "【短期課程】UBC 2026 暑期課程獎學金申請_4/1申請截止",
         "116學年度(2027秋季班)起台南校區智慧科學暨綠能學院系所整併事",
         "【獎學金】116學年度陽明交大陸在校生獎學金自2027年1月15日開放申請(3月15日中午12點截止)",
         "【課程】APRU全球高齡化微證書課程 APRU Mini Certificate in Global Aging 2027"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "NTHU",
@@ -234,12 +235,12 @@
         "【DS】International 2027 Spring Degree seeking Students Admission Result",
         "【OIA】Ripple | 2027 NCHU Open-Air Film Festival 🎥"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "YZU",
       "url": "https://www.yzu.edu.tw/",
-      "hash": "fa72ec50785779c9c12ed8c33201426f575e5f1af92c4db1c258369c620ed2fb",
+      "hash": "54dc60511592ab5e39f6073ce3c73d674e87290a4ca1398c7a98b8ed5bc67b94",
       "matches": [
         "招生專區",
         "招生資訊",
@@ -265,9 +266,10 @@
         "生物與醫學資訊碩士學程",
         "經營管理碩士班",
         "財務金融暨會計碩士班",
-        "EMBA管理碩士在職專班"
+        "EMBA管理碩士在職專班",
+        "Copyright © 2027 元智大學 Yuan Ze University"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "NCUE",
@@ -339,12 +341,14 @@
     {
       "name": "NKUST",
       "url": "https://www.nkust.edu.tw/",
-      "hash": "2f121ac9468cb1f2635c9a72d38a7f84f99914a35c545aac376c9a39e057a4ac",
+      "hash": "16c1bc8d22fef3f36b499f510ace7ea17f5174bbda2e724a0fea34a890e48fb8",
       "matches": [
         "招生",
         "招生資訊網",
         "2027-01-13",
         "2027-01-13",
+        "2027新加坡頂尖大學短期參訪團",
+        "2027-01-12",
         "2027超商福袋掀「存股戰」？百元抽21..."
       ],
       "state": "changed"
@@ -375,7 +379,7 @@
         "「2027跨域創新設計整合國際研討會」將於2027年3月12日(五)至13日(六） 在國立雲林科技大學舉行，即日起徵求...",
         "【競賽轉知】2027台灣環境害蟲日「微觀..."
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "Tatung",
@@ -492,7 +496,7 @@
         "招生資訊",
         "招生資訊"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "National Dong Hwa University",
@@ -521,7 +525,7 @@
     {
       "name": "National Formosa University",
       "url": "https://www.nfu.edu.tw/",
-      "hash": "cba14f9ea77f0aeb7dd5542391409053d99cf43dd0afee3bed9fea4e8c8aeb11",
+      "hash": "81f0c2dfbf85044f033d3ba057ccec7afa7e9de1bc9b9115a611ead3df710563",
       "matches": [
         "招生資訊",
         "招生事務中心",
@@ -529,7 +533,6 @@
         "【教學業務組公告】再次提醒!115學年度第1學期日間部申請『休學、退學』於今日17:00截止申請",
         "2027 International Forum on Knowledge Asset Dynamics (IFKAD) 國際學術研討會徵稿資訊",
         "國科會與歐盟共同徵求2027年ERA4Health及BrainHealth跨國多邊合作計畫，歡迎教師踴躍申請",
-        "國科會與斯洛伐克研究發展署共同徵求2027年雙邊合作研究人員互訪交流PPP計畫（2年期），申請期限延長至115年12月31日",
         "【研發處轉知】中央研究院2027年「中央研究院年輕學者研究成果獎」自本（115）年12月21日起至116年1月21日止受理線上申請，請查照轉知。"
       ],
       "state": "changed"
@@ -656,7 +659,8 @@
         "2027-01-10",
         "2027-01-11"
       ],
-      "state": "scanned"
+      "state": "error",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "name": "National University of Kaohsiung",
