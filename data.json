@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T04:07:46.536563+00:00",
+  "checked": "2026-12-31T13:38:05.389614+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -14,9 +14,11 @@
     {
       "name": "NTU",
       "url": "https://oia.ntu.edu.tw/",
-      "hash": "c50d5ae04e9058a9eb0fbfc6d6279dde76ce740529c912100aa2906609aacd8f",
+      "hash": "7d043b425a7eeec1730082ca8131b81f4262ac61aa094bb7d8cd6e8bda37194f",
       "matches": [
         "申請臺大",
+        "Online Info Session for 2027 Summer+ Programs",
+        "2027 Spring+ Programs - Apply Now!",
         "2027 香港大學暑期研究實習計畫開放申請中！",
         "2027 美國聖路易華盛頓大學暑期研究實習計畫開放報名中！",
         "2027 AI Talent+ 計畫開放申請中！",
@@ -24,15 +26,15 @@
         "國科會辦理「2027年臺日青年科技人才交流計畫 ─ 選送博士生赴日研究案」即日起開放申請！",
         "2027 美國加州大學聖地牙哥分校 ISRP 暑期研究計畫開放申請中！",
         "2027 美國加州大學爾灣分校 UCInspire 計畫開放申請中！",
-        "Online Info Session for 2027 Spring+ Programs",
         "[徵才] 2027年「教育部補助臺灣優華語計畫」華語教師赴國外學校任教甄選公告-美國蒙大拿大學",
         "【轉知】韓國科學技術院Summer Research Internship 2027",
         "✈️ 2027 香港大學暑期研究實習計畫開放申請中！（提供獎學金及機票住宿補助）",
         "✈️ 2027 美國聖路易華盛頓大學暑期研究實習計畫開放報名中！（提供補助及住宿）",
         "✈️ 2027 AI Talent+ 計畫開放申請中（可獲得本校補助！）",
-        "【轉知】2027 以色列耶路撒冷希伯來大學Summer Science Internship Program"
+        "【轉知】2027 以色列耶路撒冷希伯來大學Summer Science Internship Program",
+        "[徵才] 2027年「教育部補助臺灣優華語計畫」華語教學助理赴國外學校任教甄選公告-美國印第安納大學"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "NYCU",
@@ -207,7 +209,7 @@
     {
       "name": "NCHU",
       "url": "https://oia.nchu.edu.tw/",
-      "hash": "7d8c3878531ef7c1a88a55eff79ec22b9f27cc82c1534a0178c3fcc1800b0847",
+      "hash": "86bc88e2a606dd04873e003133e461767b42b3138e4bbf60ad64b15e7107a6e3",
       "matches": [
         "Application Procedure",
         "Nomination Application",
@@ -227,13 +229,12 @@
         "Nomination Application",
         "Application Information",
         "Degree-seeking Program: International Students Application Procedure",
-        "【DS】International 2027 Spring Degree seeking Students Admission Result",
         "【OIA】2027 Fall Semester Outbound Exchange Students Result Announcement and Important Notes",
         "【OIA】The Result of Admitted Exchange Student for 2027 Spring Semester",
         "【DS】International 2027 Spring Degree seeking Students Admission Result",
         "【OIA】Ripple | 2027 NCHU Open-Air Film Festival 🎥"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "YZU",
@@ -338,19 +339,20 @@
     {
       "name": "NKUST",
       "url": "https://www.nkust.edu.tw/",
-      "hash": "934abd4f4ddb91836a74a1cf828c574433468a3a9859e0a60b5c7c1e17d7779c",
+      "hash": "2f121ac9468cb1f2635c9a72d38a7f84f99914a35c545aac376c9a39e057a4ac",
       "matches": [
         "招生",
         "招生資訊網",
         "2027-01-13",
-        "2027-01-13"
+        "2027-01-13",
+        "2027超商福袋掀「存股戰」？百元抽21..."
       ],
       "state": "changed"
     },
     {
       "name": "YunTech",
       "url": "https://www.yuntech.edu.tw/",
-      "hash": "8ddc083397f962254b1f8bf4070caa61f309148d9b9f5b76e1bb0ef38edb8e03",
+      "hash": "87bd608cb03692be868f1d28e8d14187b5bc864e973aaeabca02731d4635a87c",
       "matches": [
         "Admissions",
         "Admissions",
@@ -371,10 +373,9 @@
         "通識中心https://tgea2027.yuntech.edu.tw (https://tgea2027.yuntec...",
         "2027跨域創新設計整合國際研討會徵稿",
         "「2027跨域創新設計整合國際研討會」將於2027年3月12日(五)至13日(六） 在國立雲林科技大學舉行，即日起徵求...",
-        "【競賽轉知】2027台灣環境害蟲日「微觀...",
-        "新年快樂！2027 新目標：用雲科大企管..."
+        "【競賽轉知】2027台灣環境害蟲日「微觀..."
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "Tatung",
@@ -417,7 +418,7 @@
         "賀！2027「THE跨學科科學排名」中原大學榮登",
         "申請教務文件"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "Tamkang",
@@ -450,7 +451,7 @@
     {
       "name": "National Taiwan Ocean University",
       "url": "https://www.ntou.edu.tw/",
-      "hash": "a499bf2dd30b628a7d46c9b989d65c0377f60aaad70201d6d12aed0236b35201",
+      "hash": "eb5a57d0c6fd628e96950cba7d533352ef6b7badd1c5c95192cf240bf1f8dc64",
       "matches": [
         "永續發展碩士在職學位學程",
         "海洋政策碩士學位學程",
@@ -488,7 +489,6 @@
         "轉知衛武營國家藝術文化中心「2027衛武營音樂營」報名資訊",
         "【線上研習｜臺北科大 2027 年 1 月 AI 教學系列研習】",
         "轉知社團法人台灣智慧自動化與機器人協會辦理2027「第十六屆全國大專院校AI智動化設備創作獎」，歡迎師生踴躍參加。",
-        "轉知教育部「2027藝術才能專長領域輔導團年度研討會」徵稿訊息",
         "招生資訊",
         "招生資訊"
       ],
@@ -521,18 +521,16 @@
     {
       "name": "National Formosa University",
       "url": "https://www.nfu.edu.tw/",
-      "hash": "131213f8b965ec6860ae473d81a9a4e536a6c87413bd16a7f7bb20733927d30b",
+      "hash": "cba14f9ea77f0aeb7dd5542391409053d99cf43dd0afee3bed9fea4e8c8aeb11",
       "matches": [
         "招生資訊",
         "招生事務中心",
         "招生資訊",
         "【教學業務組公告】再次提醒!115學年度第1學期日間部申請『休學、退學』於今日17:00截止申請",
-        "【115學年度「教育部大專校院清寒優秀學生勵學獎學金」補助碩士生試辦計畫】即日起申請自116年1月6日(三)下午17:00止",
         "2027 International Forum on Knowledge Asset Dynamics (IFKAD) 國際學術研討會徵稿資訊",
         "國科會與歐盟共同徵求2027年ERA4Health及BrainHealth跨國多邊合作計畫，歡迎教師踴躍申請",
         "國科會與斯洛伐克研究發展署共同徵求2027年雙邊合作研究人員互訪交流PPP計畫（2年期），申請期限延長至115年12月31日",
-        "【研發處轉知】中央研究院2027年「中央研究院年輕學者研究成果獎」自本（115）年12月21日起至116年1月21日止受理線上申請，請查照轉知。",
-        "財團法人中鼎教育基金會請本校協助推廣宣傳，並鼓勵大學院校本國籍與外國籍學研生組隊報名參加「2027第十三屆探索台灣120h－ 醫超守護，環抱永續」活動，請查照周知。"
+        "【研發處轉知】中央研究院2027年「中央研究院年輕學者研究成果獎」自本（115）年12月21日起至116年1月21日止受理線上申請，請查照轉知。"
       ],
       "state": "changed"
     },
@@ -658,7 +656,7 @@
         "2027-01-10",
         "2027-01-11"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "National University of Kaohsiung",
