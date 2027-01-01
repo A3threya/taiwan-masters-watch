@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T14:06:03.582626+00:00",
+  "checked": "2027-01-01T22:58:59.623239+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -274,12 +274,13 @@
     {
       "name": "NCUE",
       "url": "https://www.ncue.edu.tw/",
-      "hash": "701a7c2222fb5840328f7539bd6eef36add3d0575475b938e9f4d62ee5ab274f",
+      "hash": "1099197b8cf022ecba116978627731f76e51ea7e15b0105e019eb712684c2202",
       "matches": [
         "招生資訊",
+        "2027-01-01",
         "招生"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "CGU",
@@ -648,18 +649,18 @@
     {
       "name": "Asia University",
       "url": "https://www.asia.edu.tw/",
-      "hash": "538c6e20df3f1081ab19170f42fab47bd40ef285a3837b3ce56fa7dadc2d5757",
+      "hash": "d1b6b24240e01ca487356b9bb9126ccc3e73d521acc66fbd8bfa98a90fa0a5fb",
       "matches": [
         "招生",
         "招生管道資訊",
         "招生處",
         "招生訊息",
         "2026-12-27 ~ 2027-01-09",
-        "2027-01-01",
         "2027-01-10",
-        "2027-01-11"
+        "2027-01-11",
+        "2027-01-15"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "National University of Kaohsiung",
