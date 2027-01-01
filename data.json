@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T22:56:07.191755+00:00",
+  "checked": "2027-01-01T04:25:56.690514+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -10,7 +10,7 @@
         "Computer applications",
         "Copyright © 2027 Study in Taiwan All Rights Reserved"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NTU",
@@ -60,7 +60,7 @@
         "【獎學金】116學年度陽明交大陸在校生獎學金自2027年1月15日開放申請(3月15日中午12點截止)",
         "【課程】APRU全球高齡化微證書課程 APRU Mini Certificate in Global Aging 2027"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NTHU",
@@ -269,7 +269,7 @@
         "EMBA管理碩士在職專班",
         "Copyright © 2027 元智大學 Yuan Ze University"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "NCUE",
@@ -351,12 +351,13 @@
         "2027-01-12",
         "2027超商福袋掀「存股戰」？百元抽21..."
       ],
-      "state": "changed"
+      "state": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "YunTech",
       "url": "https://www.yuntech.edu.tw/",
-      "hash": "87bd608cb03692be868f1d28e8d14187b5bc864e973aaeabca02731d4635a87c",
+      "hash": "bd4867131b073ad3d6008f69c912ca423ce7fff740e82d23a67e03a6ba1331ef",
       "matches": [
         "Admissions",
         "Admissions",
@@ -375,11 +376,9 @@
         "高階管理碩士學位學程",
         "線上成績單及證明書申請系統",
         "通識中心https://tgea2027.yuntech.edu.tw (https://tgea2027.yuntec...",
-        "2027跨域創新設計整合國際研討會徵稿",
-        "「2027跨域創新設計整合國際研討會」將於2027年3月12日(五)至13日(六） 在國立雲林科技大學舉行，即日起徵求...",
         "【競賽轉知】2027台灣環境害蟲日「微觀..."
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "Tatung",
@@ -394,7 +393,7 @@
     {
       "name": "CYCU",
       "url": "https://www.cycu.edu.tw/",
-      "hash": "7b59ce6b202808ae6779a00780f3079e3e28d2e15507166dba06bd37e4821651",
+      "hash": "dc50af427eeef003e4429e64363a6a1b1a0d201de064ecc9c3138997f5d4f345",
       "matches": [
         "招生資訊",
         "招生資訊",
@@ -420,9 +419,11 @@
         "賀！「2027 QS 世界大學永續排名」",
         "※限定名額每門學士班6人；碩士班5人。",
         "賀！2027「THE跨學科科學排名」中原大學榮登",
+        "跨年夜的倒數聲中，中原大學師生再次踏上迎接新年的旅程。12月31日師生齊聚校園，在倒數迎接2027年後，由單車及直排輪隊伍出發，挑戰34公里路程，前往總統府參加元旦升旗典禮。今年活動吸引來自8所大專校院的師生及校外人士共同參與，總計116人投入，並由緊急醫療救護社提供沿途安全與醫療協助，以青春與行動迎接新的一年。",
+        "2027-01-01",
         "申請教務文件"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "Tamkang",
@@ -535,7 +536,7 @@
         "國科會與歐盟共同徵求2027年ERA4Health及BrainHealth跨國多邊合作計畫，歡迎教師踴躍申請",
         "【研發處轉知】中央研究院2027年「中央研究院年輕學者研究成果獎」自本（115）年12月21日起至116年1月21日止受理線上申請，請查照轉知。"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "National Chin-Yi University of Technology",
@@ -659,8 +660,7 @@
         "2027-01-10",
         "2027-01-11"
       ],
-      "state": "error",
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "state": "scanned"
     },
     {
       "name": "National University of Kaohsiung",
