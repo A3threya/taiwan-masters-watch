@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T04:25:56.690514+00:00",
+  "checked": "2027-01-01T14:06:03.582626+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -351,8 +351,7 @@
         "2027-01-12",
         "2027超商福袋掀「存股戰」？百元抽21..."
       ],
-      "state": "error",
-      "error": "<urlopen error timed out>"
+      "state": "scanned"
     },
     {
       "name": "YunTech",
@@ -378,7 +377,7 @@
         "通識中心https://tgea2027.yuntech.edu.tw (https://tgea2027.yuntec...",
         "【競賽轉知】2027台灣環境害蟲日「微觀..."
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "Tatung",
@@ -423,7 +422,7 @@
         "2027-01-01",
         "申請教務文件"
       ],
-      "state": "changed"
+      "state": "scanned"
     },
     {
       "name": "Tamkang",
