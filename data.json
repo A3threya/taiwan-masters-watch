@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-02T03:55:36.985857+00:00",
+  "checked": "2027-01-02T12:45:32.212747+00:00",
   "sources": [
     {
       "name": "Study in Taiwan programme directory",
@@ -285,7 +285,7 @@
     {
       "name": "CGU",
       "url": "https://www.cgu.edu.tw/",
-      "hash": "d57030a8f9e3eea4dfbe4bc71f451bbee68991e2b1aa13d2b58b69c67a1344be",
+      "hash": "12dd9a6c7365197a8a6e4fdabdeca20e57fd4dc1971d8c6a2ee92c228d04e475",
       "matches": [
         "招生資訊",
         "116學年度碩士班考試招生",
@@ -295,10 +295,9 @@
         "【開始報名】2027長庚大學高中生寒假營隊",
         "【2027長庚大學高中生寒假營隊】 11/30 準時開搶！ 三天兩夜帶你提早體驗大學生活 醫學院 × 管理學院 × 工學院聯手出擊！ 走進大學頂尖實驗室與金融戰情室，親手做出專屬於你的實作成果！ 🔥 三大領域營隊，一次看懂怎麼選： 🔬 【生醫 × 顯微 × 探索營】 適合喜歡生物實驗、對醫藥衛生與生命科學感興趣的你！ ✔ 親手操作顯微鏡觀察生物標本、體驗發光細菌基因轉型 ✔ 進行模式生物「線蟲」實驗與小組成果發表&nbsp;&nbsp; &nbsp;📈 【AI企業領袖營】 適合對財經投資、企業管理、AI數據應用有興趣的你！ ✔ 坐進金融戰情室操作，用 Bloomberg 查行情、研究公司 ✔ 專車參訪長庚養生文化村，針對銀髮經濟進行黑客松提案&nbsp; &nbsp; 🤖 【智慧機器人自主導航挑戰營】 適合愛動手組裝、寫程式、對資訊與機電工程有興趣的你！ ✔ 從零組裝智慧自走車，學習 MakeCode 圖形化程式與超音波感測 ✔ 挑戰 HUSKYLENS 影像辨識與迷宮闖關綜合競賽",
         "長庚AI EMBA吸引台大、美日名校碩士搶讀 連兩年正取生報到率100%",
-        "2027新年快樂！",
-        "116年度「國家人權博物館研究徵件」 自即日起116年至1月7日線上受理申請，請查照。"
+        "2027新年快樂！"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "FCU",
@@ -352,7 +351,8 @@
         "2027-01-12",
         "2027超商福袋掀「存股戰」？百元抽21..."
       ],
-      "state": "scanned"
+      "state": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "YunTech",
@@ -502,13 +502,15 @@
     {
       "name": "National Dong Hwa University",
       "url": "https://www.ndhu.edu.tw/",
-      "hash": "d3514b6c24de6de7ab52df7fb64af5bfdf2146935f86469b3bbb506e539045ee",
+      "hash": "7aa6d9328740db81d36546cea523a41b4a7b41e99da9b10d778d7ad7f8fdabaf",
       "matches": [
         "招生訊息",
         "➟招生專區",
+        "2027-01-01",
+        "2027-01-01",
         "招生資訊"
       ],
-      "state": "scanned"
+      "state": "changed"
     },
     {
       "name": "National Chi Nan University",
